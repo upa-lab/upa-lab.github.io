@@ -27,6 +27,16 @@ lang: ja
 </div>
 
 
+## News
+
+{: .news-list}
+2026/12
+: M1 大﨑さんが「Compute Module 5 を用いたインターネット上のキューイング遅延の計測」というタイトルでIOTS2026でポスター発表しました。
+
+2026/11
+: M2 井爪さんの論文「Volatile CXL Memory as a Recoverable Tier for Upper LSM-Tree Levels」がIEEE ICNC'27に採択されました。
+
+
 {% include member.markdown %}
 
 <br/>

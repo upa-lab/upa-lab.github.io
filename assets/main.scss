@@ -80,6 +80,7 @@ a.page-link {
         margin-right: 0.3em;
 }
 
+
 /* flex containers */
 div.img {       text-align: center;     margin: 10px 0px 0px 0px; }
 div.img img {   max-width: 100%;        margin: 0 0 0 0; }
@@ -172,6 +173,13 @@ div.row-container a.link-box {
            so the text stays where a marked list would put it. */
         list-style: none;
         margin-left: $spacing-unit;
+}
+
+/* news */
+.news-list {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 10px 15px;
 }
 
 /* publications */
