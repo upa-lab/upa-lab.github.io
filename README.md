@@ -5,9 +5,9 @@ Initial setup on macOS:
 ```
 brew install rbenv
 rbenv init
-rbenv install $(echo .ruby-version)
+rbenv install $(cat .ruby-version)
 
-# re-open the shell to enble rbenv
+# re-open the shell to enable rbenv
 bundle install
 ```
 
