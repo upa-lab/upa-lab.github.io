@@ -41,6 +41,8 @@ For a complete list including papers prior to 2024 when the lab was established,
 #### <span class="material-symbols-outlined" aria-hidden="true">train</span>Domestic Symposium/Workshop
 {: .pub-heading}
 
+* 大﨑 敦也, 渡邊 大記, 張 亮, 中村 遼. Compute Module 5 を用いたインターネット上のキューイング遅延の計測. 第19回インターネットと運用技術シンポジウム (IOTS2026), 2026年12月 (ポスター発表)
+
 * 遠峰 隆史, 中村 遼, 宇多 仁. 研究教育ネットワーク間の継続監視ダッシュボードの開発. 研究報告インターネットと運用技術, 2026-IOT-75, 19, p. 1-7, 2026年9月
 
 * 中村 遼, 上野 幸杜, 長沖 彰, 藤原 達弥, 空閑洋平. NICオフロードを前提とした固定長バッファによる高速通信方式の検討. 電子情報通信学会 信学技報, vol.125, no. 379, IA2025-77, pp.9-14, 2026年3月
